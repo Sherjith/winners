@@ -1,0 +1,38 @@
+{
+ "id": "./",
+ "name": "Winners Worship Center",
+ "short_name": "KE Winners",
+ "description": "Daily verse, Bible lessons and church news in Kannada, Tamil and English",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#8f1188",
+ "theme_color": "#8f1188",
+ "lang": "kn",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
